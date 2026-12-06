@@ -251,11 +251,11 @@ EveBox permet de consulter les événements et d'examiner les informations assoc
 
 ![Tableau de bord EveBox avec les alertes des tests](screenshots/evebox-overview(1).png)
 
-![Tableau de bord EveBox avec les alertes des tests](screenshots/DNS.png)
+![Tableau de bord EveBox avec les alertes des tests](screenshots/evebox-DNS.png)
 
-![Tableau de bord EveBox avec les alertes des tests](screenshots/SQLi.png)
+![Tableau de bord EveBox avec les alertes des tests](screenshots/evebox-SQLi.png)
 
-![Tableau de bord EveBox avec les alertes des tests](screenshots/SSH.png)
+![Tableau de bord EveBox avec les alertes des tests](screenshots/evebox-SSH.png)
 
 
 
