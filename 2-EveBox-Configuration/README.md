@@ -88,8 +88,6 @@ Dans ce laboratoire, les paramètres suivants ont été retenus :
 - **Base de données :** SQLite
 - **Répertoire de données :** `/var/lib/evebox`
 
-![Configuration d'EveBox](screenshots/evebox-configuration.png)
-
 ### 4.1. Pourquoi choisir SQLite ?
 
 EveBox peut utiliser différents moteurs de stockage, notamment SQLite et Elasticsearch.
@@ -178,12 +176,12 @@ http://127.0.0.1:5636
 Depuis une autre machine du réseau, utiliser l'adresse IP du serveur :
 
 ```text
-http://192.168.32.159:5636
+http://<SERVER_IP>:5636
 ```
 
 L'interface permet de consulter les événements générés par Suricata, de visualiser les alertes et d'examiner les informations associées au trafic détecté.
 
-![Interface Web d'EveBox](screenshot/evebox-dashboard.png)
+![Interface Web d'EveBox](Screenshot/evebox-dashboard.png)
 
 ## 8. Résultat obtenu
 
