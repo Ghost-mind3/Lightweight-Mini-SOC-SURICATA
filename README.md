@@ -132,4 +132,4 @@ Les suggestions, améliorations de règles et retours d'expérience sont les bie
 
 ## Licence
 
-À définir.
+Libre et éducative.
